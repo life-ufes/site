@@ -12,10 +12,10 @@ sidebar:
 
 ---
 
-Na semana dos dias 5 a 9 de outubro de 2026 acontece no Centro Tecnológico (CT) da Universidade Federal do Espírito Santo (UFES) a **3ª Semana de Informática em Saúde**. O evento é organizado pelo Laboratório de Informática em Saúde (LIFE) e tem como objetivo promover a integração entre a comunidade acadêmica, profissionais e a comunidade externa através de palestras, apresentações de projetos, minicursos e oficinas na área. Além do LIFE, o evento conta com a participação de outros laboratórios e projetos da UFES, como o [Human Centered Systems Lab (HCS)](https://www.instagram.com/hcs.ufes/) e o [Padtech](https://www.instagram.com/padtechufes/).
+Na semana dos dias 5 a 9 de outubro de 2026 aconteceu no Centro Tecnológico (CT) da Universidade Federal do Espírito Santo (UFES) a **3ª Semana de Informática em Saúde**. O evento é organizado pelo Laboratório de Informática em Saúde (LIFE) e tem como objetivo promover a integração entre a comunidade acadêmica, profissionais e a comunidade externa através de palestras, apresentações de projetos, minicursos e oficinas na área. Além do LIFE, o evento conta com a participação de outros laboratórios e projetos da UFES, como o [Human Centered Systems Lab (HCS)](https://www.instagram.com/hcs.ufes/) e o [Padtech](https://www.instagram.com/padtechufes/).
 
 
-O evento é 100% gratuito e ocorre dentro da [Semana do Conhecimento da UFES](https://semanadoconhecimento.ufes.br/) e a mostra de projetos é parte do [CT de Portas abertas](https://www.instagram.com/ct.ufes/p/Cyg1Z2rPVn4/?img_index=1). É uma ótima oportunidade para conhecer mais sobre a área de Informática em Saúde e suas aplicações, bem como interagir com profissionais e pesquisadores da área. A programação completa é descrita a seguir, com eventos para diversos públicos alvos.
+O evento foi 100% gratuito e ocorreu dentro da [Semana do Conhecimento da UFES](https://semanadoconhecimento.ufes.br/) e a mostra de projetos foi parte do [CT de Portas abertas](https://www.instagram.com/ct.ufes/p/Cyg1Z2rPVn4/?img_index=1). Foi uma ótima oportunidade para conhecer mais sobre a área de Informática em Saúde e suas aplicações, bem como interagir com profissionais e pesquisadores da área. A programação completa do que ocorreu no evento é descrito a seguir:
 
 
 ## Programação
@@ -27,10 +27,7 @@ O evento é 100% gratuito e ocorre dentro da [Semana do Conhecimento da UFES](ht
   - **Palestrante**: Bruno Simão dos Santos
   - **Afiliação**: Dermatologista, integrante do Núcleo de Telemedicina do Hospital Sírio-Libanês e coordenador do Departamento de Teledermatologia da Sociedade Brasileira de Dermatologia.
   - **Público Alvo**: qualquer pessoa que se interessa pelo tema
-  - **Local**: [Canal do LIFE no YouTube](https://www.youtube.com/live/49bB5DUZ6Yo?si=uljsw1Q9OS28AOZ9)
-    - Basta clicar no link acima para assistir à palestra ao vivo, não é necessário inscrição prévia. Você pode assistir à palestra de qualquer lugar (computador, TV, celular, etc), desde que tenha acesso à internet.
-  - **Horário**: 19h
-  - **Link para os slides**: *em breve*
+  - **Link para a palestra**: [Canal do LIFE no YouTube](https://www.youtube.com/live/49bB5DUZ6Yo?si=uljsw1Q9OS28AOZ9)
   
 
 #### Terça-feira (06/10/2026) e Quarta-feira (07/10/2026)
@@ -44,7 +41,7 @@ O evento é 100% gratuito e ocorre dentro da [Semana do Conhecimento da UFES](ht
 
 ___ 
 
-Principais projetos a serem apresentados:
+Principais projetos apresentados:
 
 - **vWalker**: é um andador robótico que auxilia na mobilidade de pessoas com dificuldades motoras, integrando sensores para segurança e uma interface de realidade virtual (RV). Ele usa jogos sérios para ensinar o uso do dispositivo de forma interativa e realista, ajustando a dificuldade conforme o usuário interage com obstáculos. Essa combinação de tecnologia assistiva e RV aprimora a reabilitação, aumentando a confiança e o engajamento.
 
@@ -69,11 +66,6 @@ Principais projetos a serem apresentados:
 
     - **Descrição**: este minicurso apresenta, de forma prática e acessível, as principais etapas envolvidas na análise computacional de imagens histopatológicas. Os participantes aprenderão como visualizar e explorar lâminas digitalizadas, navegar pelas imagens em diferentes níveis de magnificação, realizar o processamento básico das imagens e criar anotações e regiões de interesse. Ao longo do minicurso, serão apresentados exemplos de modelos de Inteligência Artificial aplicados à análise de lâminas, incluindo a execução de modelos previamente treinados para identificação e localização de regiões de interesse. A atividade busca proporcionar uma visão geral do fluxo de trabalho da histopatologia digital, desde a abertura e exploração de uma lâmina até sua análise utilizando técnicas de Inteligência Artificial.
   - **Público alvo**: estudantes de graduação e pós-graduação, profissionais da área da saúde e interessados em Inteligência Artificial, processamento de imagens e aplicações computacionais em histopatologia. Não é necessário conhecimento prévio em histopatologia; porém, conhecimentos básicos de programação em Python são desejáveis.
-  - **Local**: Remoto. Você receberá o link através do e-mail cadastrado na inscrição.
-  - **Horários**: 9h às 11h30 
-  - **Inscrição**: [Clique aqui para se inscrever](https://forms.gle/UkR5xsUDEhm99TZ46)
-  - **Vagas**: 40.
-
 
 
 #### Sexta-feira (09/10/2026)
@@ -83,11 +75,9 @@ Principais projetos a serem apresentados:
   - **Palestrante**: Dr. Breno Salgado
   - **Afiliação**: Professor do Departamento de Patologia UFES. 
   - **Público Alvo**: qualquer pessoa que se interessa pelo tema
-  - **Local**: auditório do CT-13
-  - **Horário**: 10h
-  - **Slides**: *em breve*
+  - **Slides**: [clique aqui](#)
 
-  Após a palestra, haverá um momento de confraternização com os participantes, com coffee break e socialização.
+  
 
 
 
